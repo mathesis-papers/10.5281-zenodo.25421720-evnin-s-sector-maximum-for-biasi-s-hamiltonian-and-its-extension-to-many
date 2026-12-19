@@ -5,13 +5,15 @@
 Extending De Clerck and Evnin’s result for σ = 1, we prove by counting particle pairs Evnin’s “working guess” (arXiv:2607.25445v3, §2.3, pp. 8–9, footnote 1 and (33)) that the largest eigenvalue in each nonempty sector of particle number N and momentum M is (N−1)(N+2σM)/2 for every real σ ≥ 1. The eigenvalue is simple. For interactions of order d with positive product weights, a test on d+1 particles characterizes when the same factorial vector maximizes the energy in every sector.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25421721](https://doi.org/10.5281/zenodo.25421721)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25421720](https://doi.org/10.5281/zenodo.25421720)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [evnin-2026-quantum-sector-maximum](https://mathesis-omega-research.apps.chrono-ai.fun/papers/evnin-2026-quantum-sector-maximum?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Evnin's sector maximum for Biasi's Hamiltonian and its extension to many-body interactions. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/evnin-2026-quantum-sector-maximum?version=1
+Haobo Ma, Wenlin Zhang (2026). Evnin's sector maximum for Biasi's Hamiltonian and its extension to many-body interactions. Mathesis, version 1. https://doi.org/10.5281/zenodo.25421721
 
 ## Statement progress
 
