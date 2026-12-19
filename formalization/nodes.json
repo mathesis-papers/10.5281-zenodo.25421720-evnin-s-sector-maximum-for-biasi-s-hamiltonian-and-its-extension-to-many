@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:evnin-2026-quantum-sector-maximum:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "ceedb7be10f7e4b35b7c69f6a4a8798b45efdbd7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ceedb7be10f7e4b35b7c69f6a4a8798b45efdbd7/D5/S3/Quantum/FockSpace/EvninQuantumSector.lean"
+      },
+      "lineage": "collected:evnin-2026-quantum-sector-maximum:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "evnin-2026-quantum-sector-maximum",
+      "scope": "in_scope",
+      "statement": "The vector $v$ is an eigenvector of $H$ in every nonempty sector\nif and only if $q_j=a+bj$ for constants $a,b$. In that case it spans\nthe top eigenspace and the eigenvalue is\n\\[\n a\\binom N2+b(N-1)M .\n\\]\nFor necessity it suffices to assume the eigenvector property for $N=3$\nand every $M$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Evnin's sector maximum for Biasi's Hamiltonian and its extension to many-body interactions",
+      "toolchain": null,
+      "version": 1,
+      "work": "evnin-2026-quantum-sector-maximum"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:evnin-2026-quantum-sector-maximum:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ceedb7be10f7e4b35b7c69f6a4a8798b45efdbd7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ceedb7be10f7e4b35b7c69f6a4a8798b45efdbd7/D5/S3/Quantum/FockSpace/EvninQuantumSector.lean"
+      },
+      "lineage": "collected:evnin-2026-quantum-sector-maximum:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "evnin-2026-quantum-sector-maximum",
+      "scope": "in_scope",
+      "statement": "In every nonempty sector the greatest eigenvalue is\n$(N-1)(N+2\\sigma M)/2$, with eigenspace $\\mathbb C v$.\nFor $N\\ge1$, $\\|v\\|^2=R_M(N)/N!$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Evnin's sector maximum for Biasi's Hamiltonian and its extension to many-body interactions",
+      "toolchain": null,
+      "version": 1,
+      "work": "evnin-2026-quantum-sector-maximum"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:evnin-2026-quantum-sector-maximum:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ceedb7be10f7e4b35b7c69f6a4a8798b45efdbd7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ceedb7be10f7e4b35b7c69f6a4a8798b45efdbd7/D5/S3/Quantum/FockSpace/EvninQuantumSector.lean"
+      },
+      "lineage": "collected:evnin-2026-quantum-sector-maximum:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "evnin-2026-quantum-sector-maximum",
+      "scope": "in_scope",
+      "statement": "For positive $A,c$, the following are equivalent: $v$ is an eigenvector\nof $H_d$ in every nonempty sector, it is one for $N=d+1$ and all $M$,\nand $Q_j=a+bj$ for some constants $a,b$. In this case for $N\\ge d$\nit spans the top eigenspace and the maximum is\n\\[\n a\\binom Nd+b\\binom{N-1}{d-1}M .\n\\]\nIn particular the Raney weights $A_j=R_j(1)$ and\n$c_j=(1+\\sigma j)/R_j(d)$ give $a=1$, $b=\\sigma$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Evnin's sector maximum for Biasi's Hamiltonian and its extension to many-body interactions",
+      "toolchain": null,
+      "version": 1,
+      "work": "evnin-2026-quantum-sector-maximum"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:evnin-2026-quantum-sector-maximum:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ceedb7be10f7e4b35b7c69f6a4a8798b45efdbd7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ceedb7be10f7e4b35b7c69f6a4a8798b45efdbd7/D5/S3/Quantum/FockSpace/EvninQuantumSector.lean"
+      },
+      "lineage": "collected:evnin-2026-quantum-sector-maximum:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "evnin-2026-quantum-sector-maximum",
+      "scope": "in_scope",
+      "statement": "For the positive weights of Theorem~1 with $q_j=a+bj$,\n$h(z)\\le aN_c^2/2+bN_cM_c$. Equality holds precisely for\n$z_i=C\\sqrt{A_i}\\,p^i$ with $C,p\\in\\mathbb C$ subject to the two\nfiniteness conditions, taking $p^0=1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Evnin's sector maximum for Biasi's Hamiltonian and its extension to many-body interactions",
+      "toolchain": null,
+      "version": 1,
+      "work": "evnin-2026-quantum-sector-maximum"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:evnin-2026-quantum-sector-maximum:1:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ceedb7be10f7e4b35b7c69f6a4a8798b45efdbd7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ceedb7be10f7e4b35b7c69f6a4a8798b45efdbd7/D5/S3/Quantum/FockSpace/EvninQuantumSector.lean"
+      },
+      "lineage": "collected:evnin-2026-quantum-sector-maximum:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "evnin-2026-quantum-sector-maximum",
+      "scope": "in_scope",
+      "statement": "For these lowest Landau level weights put\n$Z=\\sum_{i\\ge0}\\sqrt{i+1}\\,\\overline z_{i+1}z_i$. Then\n\\[\n h(z)\\ge N_c^2/2-(N_cM_c-|Z|^2)/4 .\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Evnin's sector maximum for Biasi's Hamiltonian and its extension to many-body interactions",
+      "toolchain": null,
+      "version": 1,
+      "work": "evnin-2026-quantum-sector-maximum"
+    }
+  ]
+}

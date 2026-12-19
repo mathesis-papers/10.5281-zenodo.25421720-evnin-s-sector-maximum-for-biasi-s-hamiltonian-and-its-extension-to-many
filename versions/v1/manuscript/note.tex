@@ -1,0 +1,318 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Evnin's sector maximum for Biasi's Hamiltonian and its extension to many-body interactions},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Finite quantum sectors; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Evnin's sector maximum for Biasi's Hamiltonian and its extension to many-body interactions}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Extending De Clerck and Evnin's result for $\sigma=1$, we prove by counting particle pairs Evnin's ``working guess''
+(arXiv:2607.25445v3, \S2.3, pp.~8--9, footnote~1 and (33)) that the
+largest eigenvalue in each nonempty sector of particle number $N$ and
+momentum $M$ is $(N-1)(N+2\sigma M)/2$ for every real $\sigma\ge1$.
+The eigenvalue is simple. For interactions of order $d$ with positive product weights,
+a test on $d+1$ particles characterizes when the same factorial
+vector maximizes the energy in every sector.
+\end{abstract}
+
+\section{The sector and its pair operators}
+Evnin inferred the formula from diagonalizations and proved the related
+classical inequality (34) by a sum of squares
+\cite[\S2.3 and Appendix B]{E}. For $\sigma=1$, Evnin and Piensuk observed the formula \cite[(31)]{EP}.
+De Clerck and Evnin proved the quantum bound and constructed the unique highest energy
+state using a raising operator \cite[(5.15) and \S7, pp.~17--18]{DE}.
+We extend their explicit factorial vector \cite[(15), (24)--(25)]{I}
+to arbitrary $\sigma\ge1$. Its factorials
+cancel the amplitudes of pair removal, leaving a sum over pairs that
+depends only on $N$ and $M$.
+
+For nonnegative integers $N,M$, take the orthonormal basis
+$|\eta\rangle$ indexed by
+\[
+ \mathcal S_{N,M}=\left\{\eta\in\mathbb Z_{\ge0}^{M+1}:
+ \sum_{i=0}^M\eta_i=N,\quad \sum_{i=0}^M i\eta_i=M\right\}.
+\]
+We assume this set is nonempty. No occupied mode can exceed $M$.
+For $N\ge2$ and $i+l=j\le M$, the operator $P_{il}$ removes an
+ordered pair from modes $i,l$. Writing $e_i$ for the unit occupation
+at $i$ and $\delta_{il}$ for the Kronecker delta, set
+\[
+ P_{il}|\eta\rangle=
+ \sqrt{\eta_i(\eta_l-\delta_{il})}\,|\eta-e_i-e_l\rangle
+\]
+when removal is possible, and zero otherwise. The target has $N-2$
+particles and momentum $M-j$, with trailing zeroes understood.
+For positive real sequences $A=(A_i)$ and $c=(c_j)$ indexed from zero,
+define
+\begin{equation}\label{blocks}
+ w_{jk}=\sqrt{A_kA_{j-k}},\quad
+ B_j=\sum_{k=0}^j w_{jk}P_{k,j-k},\quad
+ H=\frac12\sum_{j=0}^M c_j B_j^*B_j .
+\end{equation}
+Both orders of distinct modes occur. For $N<2$ put $H=0$.
+
+\section{The maximum and a converse}
+Write
+\[
+ q_j=c_j\sum_{k=0}^j A_k A_{j-k},\qquad
+ v_\eta=\prod_{i=0}^M\frac{A_i^{\eta_i/2}}{\sqrt{\eta_i!}} .
+\]
+We use $v$ in each sector, without normalizing its length.
+
+\begin{theorem}\label{affine}
+The vector $v$ is an eigenvector of $H$ in every nonempty sector
+if and only if $q_j=a+bj$ for constants $a,b$. In that case it spans
+the top eigenspace and the eigenvalue is
+\[
+ a\binom N2+b(N-1)M .
+\]
+For necessity it suffices to assume the eigenvector property for $N=3$
+and every $M$.
+\end{theorem}
+
+\begin{proof}
+For $N\ge2$ fix a residual occupation $\zeta$ of $N-2$ particles
+and momentum $M-j$. If $\eta=\zeta+e_i+e_l$ with $i+l=j$,
+cancellation gives
+\[
+ \sqrt{\eta_i(\eta_l-\delta_{il})}\,v_\eta
+ =\sqrt{A_iA_l}\,v_\zeta .
+\]
+For $i=l$ the factorial ratio contributes
+$1/\sqrt{(\zeta_i+2)(\zeta_i+1)}$, so this also covers a repeated
+mode. Thus $(B_jv)_\zeta=(\sum_{k=0}^j w_{jk}^2)v_\zeta$.
+Applying the adjoint and using the cancellation once more yields
+\begin{equation}\label{ratio}
+ \frac{(Hv)_\eta}{v_\eta}
+ =\frac12\sum_{i,l=0}^M q_{i+l}\eta_i(\eta_l-\delta_{il})
+ =\sum_{1\le r<s\le N}q_{x_r+x_s},
+\end{equation}
+where $x_1,\ldots,x_N$ list the particle modes with multiplicities.
+Indeed each admissible ordered removal contributes its squared amplitude
+times $q_{i+l}/2$, and no such pair has momentum above $M$.
+
+For affine $q$, each particle occurs $N-1$ times in the last sum,
+giving the claimed scalar. Conversely, compare the triples
+$(0,0,m)$ and $(0,1,m-1)$ at momentum $m\ge2$.
+Equality of the ratios gives
+\[
+ q_0+2q_m=q_1+q_{m-1}+q_m .
+\]
+All first differences therefore equal $q_1-q_0$.
+
+To see maximality and simplicity, let $\lambda$ denote the common
+ratio. The matrix $H$ is real symmetric with nonnegative entries.
+For a complex vector $u$ write $f_\eta=u_\eta/v_\eta$. Expanding
+the square and using $Hv=\lambda v$ gives
+\[
+ \langle u,(\lambda I-H)u\rangle
+ =\frac12\sum_{\eta,\xi}H_{\eta\xi}v_\eta v_\xi
+       |f_\eta-f_\xi|^2 .
+\]
+Thus $\lambda$ is maximal. Equality forces equal values of $f$
+across every positive matrix entry. Replacing two particles in positive
+modes $i,l$ by particles in $0,i+l$ gives such an entry, since both
+pairs leave the same residual occupation in $B_{i+l}$. Each move
+reduces the number of particles in positive modes by one. All paths
+end at the occupation with one particle in mode $M$ and the rest in
+mode zero for $M>0$. For $M=0$ there is just one occupation.
+Hence $f$ is constant. For $N=0$ (necessarily $M=0$) and $N=1$
+the sector is one-dimensional and the formula gives zero.
+\end{proof}
+
+\section{Evnin's formula}
+Fix real $\sigma\ge1$. For integers $r\ge1$ put
+\[
+ R_j(r)=\frac{r\,\Gamma(\sigma j+r)}
+ {\Gamma((\sigma-1)j+r+1)\,\Gamma(j+1)},\qquad
+ A_j=R_j(1),\qquad c_j=\frac{1+(\sigma-1)j/2}{A_j}.
+\]
+All weights are positive. Expanding \eqref{blocks} gives the normally
+ordered quantization of Biasi's Hamiltonian in
+\cite[(19), (30)--(32)]{E}. Each pair of ordered splits $k,l$ of $j$
+has coefficient $c_j w_{jk}w_{jl}/2$ multiplying
+$P_{k,j-k}^*P_{l,j-l}$.
+
+\begin{corollary}
+In every nonempty sector the greatest eigenvalue is
+$(N-1)(N+2\sigma M)/2$, with eigenspace $\mathbb C v$.
+For $N\ge1$, $\|v\|^2=R_M(N)/N!$.
+\end{corollary}
+\begin{proof}
+For completeness, the convolution in \cite[Appendix B, (47)--(48)]{E}
+follows by taking the formal series $U=t(1+U)^\sigma$ with zero
+constant term. For $j\ge1$, change variables $t=u/(1+u)^\sigma$
+in the coefficient residue of the derivative to obtain
+\[
+ j[t^j](1+U)^r
+ =\operatorname{Res}_{u=0}r(1+u)^{r-1+\sigma j}u^{-j}\,du
+ =r\binom{\sigma j+r-1}{j-1}=jR_j(r).
+\]
+Here $[t^j]$ extracts a coefficient. The substitution preserves residues
+since $t=u+O(u^2)$, so $dt/t$ has residue one and every other
+$t^n\,dt$ is an exact derivative. The constant terms are $R_0(r)=1$.
+Squaring $1+U$ now gives $\sum_k A_kA_{j-k}=R_j(2)$, with
+$0\le k\le j$. By the gamma recurrence,
+\[
+ q_j=\left(1+\frac{(\sigma-1)j}{2}\right)
+ \frac{2(\sigma j+1)}{(\sigma-1)j+2}=1+\sigma j .
+\]
+Theorem~\ref{affine} gives the spectral assertion. By the multinomial
+theorem $N!\|v\|^2=[t^M](1+U)^N=R_M(N)$ for $N\ge1$.
+\end{proof}
+
+\section{Interactions of higher order}
+For an integer $d\ge2$, let $K=(k_1,\ldots,k_d)$ run over ordered
+lists of nonnegative modes, with sum $|K|$ and multiplicity vector $m$.
+Put $w_K=\sqrt{\prod_r A_{k_r}}$. For $N\ge d$ and $|K|\le M$
+define $P_K|\eta\rangle=D_K(\eta)|\eta-m\rangle$ with
+$D_K(\eta)^2=\prod_i\eta_i!/(\eta_i-m_i)!$ and $D_K(\eta)\ge0$
+when $m\le\eta$. Otherwise the amplitude and output vanish. Set
+\[
+ B_j^{(d)}=\sum_{|K|=j} w_K P_K,\quad
+ H_d=\frac1{d!}\sum_{j=0}^M c_j(B_j^{(d)})^*B_j^{(d)},\quad
+ Q_j=c_j\sum_{|K|=j}w_K^2 .
+\]
+For $N<d$, $H_d=0$ and every vector has zero energy.
+
+\begin{corollary}
+For positive $A,c$, the following are equivalent: $v$ is an eigenvector
+of $H_d$ in every nonempty sector, it is one for $N=d+1$ and all $M$,
+and $Q_j=a+bj$ for some constants $a,b$. In this case for $N\ge d$
+it spans the top eigenspace and the maximum is
+\[
+ a\binom Nd+b\binom{N-1}{d-1}M .
+\]
+In particular the Raney weights $A_j=R_j(1)$ and
+$c_j=(1+\sigma j)/R_j(d)$ give $a=1$, $b=\sigma$.
+\end{corollary}
+\begin{proof}
+For $\zeta=\eta-m$ the cancellation is $D_K(\eta)v_\eta=w_Kv_\zeta$.
+Thus $B_j^{(d)}v$ has coordinates $(Q_j/c_j)v_\zeta$, and the
+adjoint gives
+\[
+ \frac{(H_dv)_\eta}{v_\eta}
+ =\frac1{d!}\sum_{|K|\le M} Q_{|K|}D_K(\eta)^2
+ =\sum_{\substack{S\subseteq\{1,\ldots,N\}\\|S|=d}}
+ Q_{\sum_{r\in S}x_r}.
+\]
+The squared amplitude counts ordered selections of distinct particles,
+so each subset occurs $d!$ times even for repeated modes. Each particle
+belongs to $\binom{N-1}{d-1}$ subsets, giving the affine formula.
+At $N=d+1$ each subset omits one particle. Comparing lists
+$(m,0,\ldots,0)$ and $(m-1,1,0,\ldots,0)$ for $m\ge2$ gives
+$Q_0+dQ_m=Q_1+Q_{m-1}+(d-1)Q_m$, forcing affinity.
+The square identity in Theorem~1 applies because any pair move
+can include $d-2$ further particles removed and restored unchanged,
+so the same graph is connected. Finally $[t^j](1+U)^d=R_j(d)$
+gives the stated example.
+\end{proof}
+
+\section{Classical bounds and equality}
+For complex amplitudes $z_i$ let $N_c=\sum_i|z_i|^2$,
+$M_c=\sum_i i|z_i|^2$, both finite. The classical pair energy is
+\[
+ h(z)=\frac12\sum_{j\ge0}c_j
+ \left|\sum_{k=0}^j w_{jk}z_k z_{j-k}\right|^2 .
+\]
+\begin{corollary}
+For the positive weights of Theorem~1 with $q_j=a+bj$,
+$h(z)\le aN_c^2/2+bN_cM_c$. Equality holds precisely for
+$z_i=C\sqrt{A_i}\,p^i$ with $C,p\in\mathbb C$ subject to the two
+finiteness conditions, taking $p^0=1$.
+\end{corollary}
+\begin{proof}
+Cauchy--Schwarz bounds twice the energy by
+$\sum_{k,l\ge0}q_{k+l}|z_k|^2|z_l|^2=aN_c^2+2bN_cM_c$.
+All terms are nonnegative. Equality requires and suffices that
+$y_k y_l$ depend only on $k+l$, where $y_i=z_i/\sqrt{A_i}$.
+If $y_0=0$ then $y_i^2=y_0y_{2i}=0$ for all $i$. Otherwise
+$y_0y_{i+1}=y_1y_i$ gives the geometric progression.
+\end{proof}
+
+This recovers Evnin's classical bound (34) \cite[Appendix B]{E}.
+For the lowest Landau level \cite[(25)--(28)]{E}, take $A_i=1/i!$
+and $c_j=j!/2^j$. The binomial theorem gives $q_j=1$, so Theorem~1
+recovers the maximum $\binom N2$ of \cite[(43), \S III.C]{C}
+and proves simplicity. Corollary~4 gives $h\le N_c^2/2$,
+with equality exactly for $z_i=Cp^i/\sqrt{i!}$.
+
+\begin{corollary}
+For these lowest Landau level weights put
+$Z=\sum_{i\ge0}\sqrt{i+1}\,\overline z_{i+1}z_i$. Then
+\[
+ h(z)\ge N_c^2/2-(N_cM_c-|Z|^2)/4 .
+\]
+\end{corollary}
+\begin{proof}
+For this bound of Schwinte \cite[Theorem 1.3]{S}, written as
+\cite[(29)]{E}, first take finitely supported $z$. Give polynomials
+in $x,y$ the norm with orthonormal basis $x^ky^l/\sqrt{k!l!}$.
+The change to $u=(x+y)/\sqrt2$, $t=(x-y)/\sqrt2$ preserves this
+norm, since integration against
+$\pi^{-2}e^{-|x|^2-|y|^2}$ on $\mathbb C^2$ gives it by polar
+coordinates and the change is unitary.
+Put $F(x)=\sum z_kx^k/\sqrt{k!}$ and $G=F(x)F(y)$.
+Then $\|G\|^2=N_c^2$. Its $t$-independent part $F(u/\sqrt2)^2$
+has squared norm $2h(z)$ by expansion. Symmetry eliminates odd
+powers of $t$. Differentiation multiplies the squared norm of each
+degree-$r$ component in $t$ by $r$, so
+\[
+ 2(N_c^2-2h(z))\le\|\partial_tG\|^2
+ =\tfrac12\|F'(x)F(y)-F(x)F'(y)\|^2=N_cM_c-|Z|^2 .
+\]
+Here $\|F'\|^2=M_c$ and $|\langle F',F\rangle|=|Z|$ in one variable.
+Truncation gives the result since $Z$ converges absolutely by
+Cauchy--Schwarz and each block of $2h$ is dominated by the summable
+sequence $\sum_{k=0}^j |z_kz_{j-k}|^2$.
+\end{proof}
+
+\paragraph{Verification.}
+In \href{https://github.com/the-omega-institute/trureturing/blob/ceedb7be10f7e4b35b7c69f6a4a8798b45efdbd7/D5/S3/Quantum/FockSpace/EvninQuantumSector.lean}{EvninQuantumSector.lean},
+\texttt{top\_finite\_sector\_eigenvalue} proves Hermiticity, the
+greatest spectral value in Corollary~2 and the nonzero eigenvector
+identity for $v$. The general criterion, simplicity, normalization,
+higher orders and classical and lowest Landau level results have written proofs above.
+
+\begin{thebibliography}{9}
+\bibitem{E} O.~Evnin, \emph{Quantum estimates for classical polynomial
+optimization}, J. Phys. A \textbf{59} (2026), 465202,
+\href{https://doi.org/10.1088/1751-8121/aebddd}{doi:10.1088/1751-8121/aebddd}.
+Numbering follows \href{https://arxiv.org/pdf/2607.25445v3}{arXiv:2607.25445v3}.
+\bibitem{DE} M.~De Clerck and O.~Evnin, \emph{A superintegrable quantum
+field theory}, \href{https://arxiv.org/pdf/2511.03373v2}{arXiv:2511.03373v2} (2026).
+\bibitem{EP} O.~Evnin and W.~Piensuk, \emph{Quantum resonant systems,
+integrable and chaotic}, \href{https://arxiv.org/pdf/1808.09173v2}{arXiv:1808.09173v2} (2018).
+\bibitem{I} M.~De Clerck and O.~Evnin, \emph{The integer spectrum of a
+superintegrable quantum field theory}, \href{https://arxiv.org/pdf/2611.05015v1}{arXiv:2611.05015v1} (2026).
+\bibitem{C} B.~Craps, M.~De Clerck, O.~Evnin and S.~Khetrapal,
+\emph{Energy level splitting for weakly interacting bosons in a harmonic trap},
+\href{https://arxiv.org/pdf/1903.04974v2}{arXiv:1903.04974v2} (2019).
+\bibitem{S} V.~Schwinte, \emph{An optimal minimization problem in the
+lowest Landau level and related questions},
+\href{https://arxiv.org/pdf/2303.03902v2}{arXiv:2303.03902v2} (2024).
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
